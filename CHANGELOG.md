@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.15.34 (2026-11-30)
+
+**Other changes**:
+
+- chore: lint (● [91c5b21](https://github.com/corejslib/vue-ext/commit/91c5b219); 👬 zdm)
+
+Compare with the previous release: [v8.15.33...v8.15.34](https://github.com/corejslib/vue-ext/compare/v8.15.33...v8.15.34)
+
 ### v8.15.33 (2026-11-24)
 
 **Other changes**:
