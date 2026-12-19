@@ -1,5 +1,17 @@
 # Changelog
 
+### v8.16.0 (2026-12-19)
+
+**New features**:
+
+- \[MINOR] feat: update russian translations (● [3956b4f](https://github.com/corejslib/vue-ext/commit/3956b4fc); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: rename amcharts 5 license configuration key (● [6fa0dc3](https://github.com/corejslib/vue-ext/commit/6fa0dc31); 👬 zdm)
+
+Compare with the previous release: [v8.15.35...v8.16.0](https://github.com/corejslib/vue-ext/compare/v8.15.35...v8.16.0)
+
 ### v8.15.35 (2026-12-19)
 
 **Other changes**:
