@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Language: ru\n"
-"PO-Revision-Date: 2026-10-09T18:24:06.236Z\n"
+"PO-Revision-Date: 2026-12-19T17:40:00.72598999Z\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Search-Path: /src/**\n"
 
@@ -207,9 +207,9 @@ msgstr "Боты"
 msgid "Browser"
 msgstr "Браузер"
 
-#: ../../src/components/development/monitoring/methods/charts.panel.vue:157:24
-#: ../../src/components/development/monitoring/methods/charts.panel.vue:190:24
-#: ../../src/components/development/monitoring/methods/charts.panel.vue:196:33
+#: ../../src/components/development/monitoring/methods/charts.panel.vue:160:28
+#: ../../src/components/development/monitoring/methods/charts.panel.vue:199:28
+#: ../../src/components/development/monitoring/methods/charts.panel.vue:205:37
 #: ../../src/components/development/monitoring/methods/panel.vue:153:28
 msgid "Calls"
 msgstr "Вызовы"
@@ -311,12 +311,12 @@ msgstr "Скопировать в буфер обмена"
 msgid "Copy token to the clipboard"
 msgstr "Скопировать токен в буфер обмена"
 
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:160:24
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:163:28
 msgid "CPU usage"
 msgstr "Использование CPU"
 
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:195:24
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:201:33
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:204:28
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:210:37
 msgid "CPU used"
 msgstr "Использовано CPU"
 
@@ -433,7 +433,7 @@ msgstr "Нет аккаунта? Зарегистрируйтесь"
 msgid "Done"
 msgstr "Готово"
 
-#: ../../src/components/development/monitoring/methods/charts.panel.vue:291:33
+#: ../../src/components/development/monitoring/methods/charts.panel.vue:312:37
 msgid "Duration"
 msgstr "Длительность"
 
@@ -441,7 +441,7 @@ msgstr "Длительность"
 msgid "Duration (%)"
 msgstr "Длительность (%)"
 
-#: ../../src/components/development/monitoring/methods/charts.panel.vue:285:24
+#: ../../src/components/development/monitoring/methods/charts.panel.vue:306:28
 #: ../../src/components/development/monitoring/methods/exceptions.dialog.vue:16:91
 msgid "Duration (ms)"
 msgstr "Длительность (мс)"
@@ -450,7 +450,7 @@ msgstr "Длительность (мс)"
 msgid "Duration / call (ms)"
 msgstr "Длительность / вызов (мс)"
 
-#: ../../src/components/development/monitoring/methods/charts.panel.vue:252:24
+#: ../../src/components/development/monitoring/methods/charts.panel.vue:267:28
 msgid "Duration per call (ms)"
 msgstr "Длительность вызова (мс)"
 
@@ -549,13 +549,13 @@ msgstr "Введите ваш адрес email"
 msgid "Enter your Telegram bot API token"
 msgstr "Введите API токен вашего Telegram бота"
 
-#: ../../src/components/development/monitoring/methods/charts.panel.vue:396:33
+#: ../../src/components/development/monitoring/methods/charts.panel.vue:429:37
 #: ../../src/components/development/monitoring/methods/panel.vue:175:28
 msgid "Exceptions"
 msgstr "Исключения"
 
-#: ../../src/components/development/monitoring/methods/charts.panel.vue:355:24
-#: ../../src/components/development/monitoring/methods/charts.panel.vue:390:24
+#: ../../src/components/development/monitoring/methods/charts.panel.vue:382:28
+#: ../../src/components/development/monitoring/methods/charts.panel.vue:423:28
 msgid "Exceptions (%)"
 msgstr "Исключения (%)"
 
@@ -590,20 +590,20 @@ msgstr "HDD (всего)"
 msgid "HDD (used)"
 msgstr "HDD (использовано)"
 
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:555:24
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:602:28
 msgid "HDD usage"
 msgstr "Использование HDD"
 
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:606:33
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:638:33
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:661:37
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:695:37
 msgid "HDD used"
 msgstr "Использовано HDD"
 
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:632:24
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:689:28
 msgid "HDD used (%)"
 msgstr "Использовано HDD (%)"
 
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:600:24
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:655:28
 msgid "HDD used (MB)"
 msgstr "Использовано HDD (МБ)"
 
@@ -955,20 +955,20 @@ msgstr "RAM (всего)"
 msgid "RAM (used)"
 msgstr "RAM (использовано)"
 
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:265:24
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:280:28
 msgid "RAM usage"
 msgstr "Использование RAM"
 
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:316:33
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:348:33
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:339:37
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:373:37
 msgid "RAM used"
 msgstr "Использовано RAM"
 
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:342:24
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:367:28
 msgid "RAM used (%)"
 msgstr "Использовано RAM (%)"
 
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:310:24
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:333:28
 msgid "RAM used (MB)"
 msgstr "Использовано RAM (МБ)"
 
@@ -1048,20 +1048,20 @@ msgstr "Выбрано ролей: ${n}"
 msgid "RSS (used)"
 msgstr "RSS (использовано)"
 
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:410:24
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:441:28
 msgid "RSS usage"
 msgstr "Использование RSS"
 
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:461:33
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:493:33
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:500:37
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:534:37
 msgid "RSS used"
 msgstr "Использовано RSS"
 
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:487:24
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:528:28
 msgid "RSS used (%)"
 msgstr "Использовано RSS (%)"
 
-#: ../../src/components/development/monitoring/instances/charts.panel.vue:455:24
+#: ../../src/components/development/monitoring/instances/charts.panel.vue:494:28
 msgid "RSS used (MB)"
 msgstr "Использовано RSS (МБ)"
 
@@ -1179,15 +1179,15 @@ msgstr "Текст статуса"
 msgid "Stop bot"
 msgstr "Остановить бота"
 
-#: ../../src/components/telegram/bot/details/charts.panel.vue:177:33
-#: ../../src/components/telegram/bot/details/charts.panel.vue:257:24
-#: ../../src/components/telegram/bot/details/charts.panel.vue:290:24
-#: ../../src/components/telegram/bot/details/charts.panel.vue:296:33
+#: ../../src/components/telegram/bot/details/charts.panel.vue:186:37
+#: ../../src/components/telegram/bot/details/charts.panel.vue:274:28
+#: ../../src/components/telegram/bot/details/charts.panel.vue:313:28
+#: ../../src/components/telegram/bot/details/charts.panel.vue:319:37
 #: ../../src/components/telegram/bot/details/info.panel.vue:49:94
-#: ../../src/components/telegram/bot/links/charts.panel.vue:176:33
-#: ../../src/components/telegram/bot/links/charts.panel.vue:256:24
-#: ../../src/components/telegram/bot/links/charts.panel.vue:289:24
-#: ../../src/components/telegram/bot/links/charts.panel.vue:295:33
+#: ../../src/components/telegram/bot/links/charts.panel.vue:185:37
+#: ../../src/components/telegram/bot/links/charts.panel.vue:273:28
+#: ../../src/components/telegram/bot/links/charts.panel.vue:312:28
+#: ../../src/components/telegram/bot/links/charts.panel.vue:318:37
 #: ../../src/components/telegram/bot/links/details.panel.vue:37:109
 #: ../../src/components/telegram/bot/links/panel.vue:27:140
 #: ../../src/components/telegram/bots.panel.vue:27:144
@@ -1231,15 +1231,15 @@ msgstr "Токен удален"
 msgid "Token name"
 msgstr "Имя токена"
 
-#: ../../src/components/telegram/bot/details/charts.panel.vue:138:24
-#: ../../src/components/telegram/bot/details/charts.panel.vue:171:24
-#: ../../src/components/telegram/bot/links/charts.panel.vue:137:24
-#: ../../src/components/telegram/bot/links/charts.panel.vue:170:24
+#: ../../src/components/telegram/bot/details/charts.panel.vue:141:28
+#: ../../src/components/telegram/bot/details/charts.panel.vue:180:28
+#: ../../src/components/telegram/bot/links/charts.panel.vue:140:28
+#: ../../src/components/telegram/bot/links/charts.panel.vue:179:28
 msgid "Total subscribed users"
 msgstr "Всего подписчиков"
 
-#: ../../src/components/telegram/bot/details/charts.panel.vue:195:24
-#: ../../src/components/telegram/bot/links/charts.panel.vue:194:24
+#: ../../src/components/telegram/bot/details/charts.panel.vue:206:28
+#: ../../src/components/telegram/bot/links/charts.panel.vue:205:28
 msgid "Total unsubscribed users"
 msgstr "Всего отписавшихся пользователей"
 
@@ -1264,13 +1264,13 @@ msgstr "Не удалось подключиться к серверу API. Пр
 msgid "Unable to load data"
 msgstr "Не удалось загрузить данные"
 
-#: ../../src/components/telegram/bot/details/charts.panel.vue:201:33
-#: ../../src/components/telegram/bot/details/charts.panel.vue:314:24
-#: ../../src/components/telegram/bot/details/charts.panel.vue:320:33
+#: ../../src/components/telegram/bot/details/charts.panel.vue:212:37
+#: ../../src/components/telegram/bot/details/charts.panel.vue:339:28
+#: ../../src/components/telegram/bot/details/charts.panel.vue:345:37
 #: ../../src/components/telegram/bot/details/info.panel.vue:50:96
-#: ../../src/components/telegram/bot/links/charts.panel.vue:200:33
-#: ../../src/components/telegram/bot/links/charts.panel.vue:313:24
-#: ../../src/components/telegram/bot/links/charts.panel.vue:319:33
+#: ../../src/components/telegram/bot/links/charts.panel.vue:211:37
+#: ../../src/components/telegram/bot/links/charts.panel.vue:338:28
+#: ../../src/components/telegram/bot/links/charts.panel.vue:344:37
 #: ../../src/components/telegram/bot/links/details.panel.vue:38:111
 #: ../../src/components/telegram/bot/links/panel.vue:29:144
 #: ../../src/components/telegram/bots.panel.vue:29:148
@@ -1340,7 +1340,7 @@ msgstr "Пользователи"
 msgid "Users & permissions"
 msgstr "Пользователи и разрешения"
 
-#: ../../src/components/about.dialog.vue:40:25
+#: ../../src/components/about.dialog.vue:42:25
 msgid "Version info copied"
 msgstr "Информация о версии скопирована в буфер обмена"
 
