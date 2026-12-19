@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.15.35 (2026-12-19)
+
+**Other changes**:
+
+- chore: update webpack config (● [ec82618](https://github.com/corejslib/vue-ext/commit/ec82618c); 👬 zdm)
+
+Compare with the previous release: [v8.15.34...v8.15.35](https://github.com/corejslib/vue-ext/compare/v8.15.34...v8.15.35)
+
 ### v8.15.34 (2026-11-30)
 
 **Other changes**:
