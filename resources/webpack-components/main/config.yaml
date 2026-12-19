@@ -7,7 +7,6 @@ build:
 config:
   amcharts5License: ~
 
-  darkMode: auto
   theme:
     baseColor: green
     accentColor: red

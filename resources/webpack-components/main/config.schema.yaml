@@ -16,10 +16,6 @@
   properties:
     amcharts5License: { type: ["null", string] }
 
-    darkMode:
-      anyOf:
-        - const: auto
-        - type: boolean
     theme:
       type: object
       properties:
@@ -28,7 +24,7 @@
       additionalProperties: false
       required: [baseColor, accentColor]
 
-  required: [darkMode, theme]
+  required: []
 
 - $id: colors
   enum: [amber, blue, blue-grey, brown, cyan, deep-orange, deep-purple, green, grey, indigo, light-blue, light-green, lime, orange, pink, purple, red, teal, yellow]
