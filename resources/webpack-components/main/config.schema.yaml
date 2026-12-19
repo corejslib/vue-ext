@@ -14,7 +14,7 @@
 - $id: config
   type: object
   properties:
-    amcharts5LicenseKey: { type: ["null", string] }
+    amcharts5License: { type: ["null", string] }
 
     theme:
       type: object

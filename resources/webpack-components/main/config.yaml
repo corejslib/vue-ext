@@ -5,7 +5,7 @@ build:
   ewcVersion: 7.5.0
 
 config:
-  amcharts5LicenseKey: ~
+  amcharts5License: ~
 
   theme:
     darkMode: auto
