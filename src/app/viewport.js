@@ -1,34 +1,15 @@
 import "#ext";
 import "#ewc";
 import VueViewport from "@corejslib/vue/app/viewport";
-import Router from "#src/app/router";
-import Telegram from "#src/app/telegram";
 
 // must be impoerted after ExtJS
 await import( "@fortawesome/fontawesome-free/css/all.min.css" );
 await import( "./viewport/ext.override.masks.js" );
 
 export default class VueExtViewport extends VueViewport {
-    #router;
-    #telegram;
-
-    // properties
-    get router () {
-        return this.#router;
-    }
-
-    get telegram () {
-        return this.#telegram;
-    }
 
     // public
     async init () {
-
-        // init router
-        this.#router = new Router( this );
-
-        // init telegram
-        this.#telegram = await Telegram.new( this );
 
         // set theme listeners
         this.app.theme.on( "darkModeChange", this.#applyTheme.bind( this ) );
