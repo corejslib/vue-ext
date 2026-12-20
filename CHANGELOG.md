@@ -1,5 +1,25 @@
 # Changelog
 
+### v8.17.0 (2026-12-20)
+
+**New features**:
+
+- \[MINOR] feat: add router and telegram initialization to viewport (● [0a5bba5](https://github.com/corejslib/vue-ext/commit/0a5bba51); 👬 zdm)
+
+- \[MINOR] feat: migrating to primevue (● [2694533](https://github.com/corejslib/vue-ext/commit/26945333), [2857673](https://github.com/corejslib/vue-ext/commit/2857673f), [fa84558](https://github.com/corejslib/vue-ext/commit/fa84558e); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: move darkMode to the top-level config (● [a569321](https://github.com/corejslib/vue-ext/commit/a5693212); 👬 zdm)
+
+- \[PATCH] refactor: remove dark mode configuration (● [7afae54](https://github.com/corejslib/vue-ext/commit/7afae547); 👬 zdm)
+
+**Other changes**:
+
+- docs: update locale source references and revision dates (● [7a5ceed](https://github.com/corejslib/vue-ext/commit/7a5ceeda); 👬 zdm)
+
+Compare with the previous release: [v8.16.0...v8.17.0](https://github.com/corejslib/vue-ext/compare/v8.16.0...v8.17.0)
+
 ### v8.16.0 (2026-12-19)
 
 **New features**:
