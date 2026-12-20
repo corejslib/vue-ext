@@ -1,13 +1,19 @@
 import VueApp from "@corejslib/vue/app";
 import Router from "#src/app/router";
+import Telegram from "#src/app/telegram";
 import AuthorizationDialog from "#src/components/authorization.dialog";
 
 export default class VueExtApp extends VueApp {
     #router;
+    #telegram;
 
     // properties
     get router () {
         return this.#router;
+    }
+
+    get telegram () {
+        return this.#telegram;
     }
 
     // public
@@ -15,6 +21,9 @@ export default class VueExtApp extends VueApp {
 
         // init router
         this.#router = new Router( this );
+
+        // init telegram
+        this.#telegram = await Telegram.new( this );
 
         return super.init();
     }
