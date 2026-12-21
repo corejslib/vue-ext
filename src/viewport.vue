@@ -1,5 +1,7 @@
 <template>
-    <ext-panel fullscreen="true" layout='{"deferRender":false,"type":"card"}' scrollable="true" @ready="_ready"/>
+    <ext-panel fullscreen="true" layout='{"deferRender":false,"type":"card"}' scrollable="true" @ready="_ready">
+        <router-view v-if="ready"/>
+    </ext-panel>
 </template>
 
 <script>
@@ -10,24 +12,33 @@ import ResetPasswordDialog from "#src/components/reset-password.dialog";
 export default {
     "extends": Viewport,
 
-    created () {
-        this.privateView = null;
-        this.publicView = null;
+    data () {
+        return {
+            "ready": false,
+        };
     },
 
     "methods": {
         async _ready ( e ) {
             const cmp = e?.detail?.cmp;
-
             if ( !cmp ) return;
 
             this.ext = cmp;
 
             this.$app.mask();
 
+            this._setupRouter();
+
             await this.$app.initSession();
 
-            this.route();
+            // the router starts the initial navigation on install
+            this.$.appContext.app.use( this.$app.router );
+
+            await this.$router.isReady();
+
+            this.ready = true;
+
+            this.$app.unmask();
         },
 
         mask () {
@@ -37,6 +48,22 @@ export default {
         unmask () {
             Ext.Viewport.unmask();
         },
+
+        // router
+        _setupRouter () {
+            const router = this.$app.router;
+
+            router.beforeEach( async to => {
+
+                // public route, or user is authorized
+                if ( to.meta.public || this.$app.user ) return true;
+
+                // private route without a session: wait for sign in, then continue navigation
+                return "/signin";
+            } );
+        },
+
+        // XXX -----------------
 
         // router
         async route () {

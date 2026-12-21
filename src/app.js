@@ -1,7 +1,9 @@
 import VueApp from "@corejslib/vue/app";
-import Router from "#src/app/router";
+import { createRouter, createWebHistory } from "vue-router";
+import routes from "@/routes";
 import Telegram from "#src/app/telegram";
 import AuthorizationDialog from "#src/components/authorization.dialog";
+import defaultRoutes from "#src/routes";
 
 export default class VueExtApp extends VueApp {
     #router;
@@ -21,7 +23,10 @@ export default class VueExtApp extends VueApp {
         window[ Symbol.for( "app" ) ] = this;
 
         // init router
-        this.#router = new Router( this );
+        this.#router = createRouter( {
+            "history": createWebHistory(),
+            "routes": [ ...defaultRoutes, ...routes ],
+        } );
 
         // init telegram
         this.#telegram = await Telegram.new( this );
