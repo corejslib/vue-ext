@@ -140,7 +140,7 @@ export default {
         },
 
         async _showCreateLinkDialog () {
-            const cmp = await this.$mount( CreateLinkDialog, {
+            const cmp = await this.$openDialog( CreateLinkDialog, {
                 "props": {
                     "telegramBotId": this.telegramBotId,
                     "onCreate": this.refresh.bind( this ),
@@ -161,7 +161,7 @@ export default {
         },
 
         async _showLinkDialog ( record ) {
-            const cmp = await this.$mount( LinkDialog, {
+            const cmp = await this.$openDialog( LinkDialog, {
                 "props": {
                     "telegramBotRecord": this.$refs.panel.ext.getViewModel().get( "telegramBotRecord" ),
                     "telegramBotLinkRecord": record,

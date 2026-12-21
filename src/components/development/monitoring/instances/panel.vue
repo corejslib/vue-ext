@@ -93,7 +93,7 @@ export default {
 
             if ( !record ) return;
 
-            const cmp = await this.$mount( ChartsDialog, {
+            const cmp = await this.$openDialog( ChartsDialog, {
                 "props": {
                     record,
                 },

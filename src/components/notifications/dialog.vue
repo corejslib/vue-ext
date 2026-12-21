@@ -29,7 +29,7 @@ export default {
         },
 
         async showNotificationsSettingsDialog () {
-            const cmp = await this.$mount( NotificationsSettingsDialog );
+            const cmp = await this.$openDialog( NotificationsSettingsDialog );
 
             cmp.ext.show();
         },

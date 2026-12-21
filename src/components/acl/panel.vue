@@ -277,7 +277,7 @@ export default {
         },
 
         async _showAddUserDialog () {
-            const cmp = await this.$mount( AddUserDialog, {
+            const cmp = await this.$openDialog( AddUserDialog, {
                 "props": {
                     "aclId": this.aclId,
                     "onAdd": () => this.refresh(),
@@ -307,7 +307,7 @@ export default {
         },
 
         async _openUserRolesDialog ( record ) {
-            const cmp = await this.$mount( RolesDialog, {
+            const cmp = await this.$openDialog( RolesDialog, {
                 "props": {
                     "aclId": this.aclId,
                     "userRecord": record,

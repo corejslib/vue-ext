@@ -397,7 +397,7 @@ export default {
         },
 
         async _showChartsDialog () {
-            const cmp = await this.$mount( import( "./charts.dialog" ), {
+            const cmp = await this.$openDialog( import( "./charts.dialog" ), {
                 "props": {
                     "telegramBotId": this.telegramBotId,
                 },

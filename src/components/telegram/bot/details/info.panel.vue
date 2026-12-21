@@ -82,8 +82,8 @@ import telegramComponents from "#src/components/telegram/components";
 import AclDialog from "#vue/components/acl/dialog";
 import LinksDialog from "../links/dialog";
 import TelegramBotModel from "../models/bot";
-import EditApiTokenGialog from "./edit-api-token.dialog";
-import EditDetailsGialog from "./edit-details.dialog";
+import EditApiTokenDialog from "./edit-api-token.dialog";
+import EditDetailsDialog from "./edit-details.dialog";
 
 export default {
     "components": { CardsPanel },
@@ -157,7 +157,7 @@ export default {
         },
 
         async _showAclDialog () {
-            const cmp = await this.$mount( AclDialog, {
+            const cmp = await this.$openDialog( AclDialog, {
                 "props": {
                     "aclId": this.record.get( "acl_id" ),
                 },
@@ -167,7 +167,7 @@ export default {
         },
 
         async _showEditDetailsDialog () {
-            const cmp = await this.$mount( EditDetailsGialog, {
+            const cmp = await this.$openDialog( EditDetailsDialog, {
                 "props": {
                     "record": this.record,
                 },
@@ -209,7 +209,7 @@ export default {
         },
 
         async _showLinksDialog () {
-            const cmp = await this.$mount( LinksDialog, {
+            const cmp = await this.$openDialog( LinksDialog, {
                 "props": {
                     "telegramBotRecord": this.record,
                 },
@@ -219,7 +219,7 @@ export default {
         },
 
         async _showEditApiTokenDialog () {
-            const cmp = await this.$mount( EditApiTokenGialog, {
+            const cmp = await this.$openDialog( EditApiTokenDialog, {
                 "props": {
                     "telegramBotId": this.record.id,
                 },

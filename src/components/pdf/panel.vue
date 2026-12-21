@@ -7,7 +7,7 @@ export default {
 
     "methods": {
         async maximize () {
-            const cmp = await this.$mount( PdfDialog, {
+            const cmp = await this.$openDialog( PdfDialog, {
                 "props": {
                     "src": this.currentSrc,
                 },

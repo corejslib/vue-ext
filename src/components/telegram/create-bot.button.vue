@@ -26,7 +26,7 @@ export default {
 
     "methods": {
         async _showCreateotDialog () {
-            const cmp = await this.$mount( CreateBotDialog, {
+            const cmp = await this.$openDialog( CreateBotDialog, {
                 "props": {
                     "onBotCreate": () => this.$emit( "botCreate" ),
                 },

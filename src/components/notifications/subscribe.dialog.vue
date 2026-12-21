@@ -34,7 +34,7 @@ export default {
         },
 
         async showNotificationsSettingsDialog () {
-            const cmp = await this.$mount( NotificationsSettingsDialog, {
+            const cmp = await this.$openDialog( NotificationsSettingsDialog, {
                 "props": {
                     "aclId": this.aclId,
                     "onUpdate": ( notification, channel, subscribed ) => this.$refs.panel.onChannelUpdate( notification, channel, subscribed ),

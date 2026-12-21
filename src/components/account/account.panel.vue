@@ -78,14 +78,14 @@ export default {
 
         // email
         async _changeEmail () {
-            const cmp = await this.$mount( ChangeEmailDialog );
+            const cmp = await this.$openDialog( ChangeEmailDialog );
 
             cmp.ext.show();
         },
 
         // password
         async _changePassword () {
-            const cmp = await this.$mount( ChangePasswordDialog );
+            const cmp = await this.$openDialog( ChangePasswordDialog );
 
             cmp.ext.show();
         },

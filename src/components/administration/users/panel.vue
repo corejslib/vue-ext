@@ -303,7 +303,7 @@ export default {
         },
 
         async showCreateUserDialog () {
-            const cmp = await this.$mount( CreateUserDialog, {
+            const cmp = await this.$openDialog( CreateUserDialog, {
                 "props": {
                     "onCreated": () => this.refresh(),
                 },
@@ -322,7 +322,7 @@ export default {
         async _showChangePasswordDialog ( button ) {
             const record = button.lookupViewModel().get( "record" );
 
-            const cmp = await this.$mount( ChangePasswordDialog, {
+            const cmp = await this.$openDialog( ChangePasswordDialog, {
                 "props": {
                     "userRecord": record,
                 },
@@ -334,7 +334,7 @@ export default {
         async _showUserSessionsDialog ( button ) {
             const record = button.lookupViewModel().get( "record" );
 
-            const cmp = await this.$mount( UserSessionsDialog, {
+            const cmp = await this.$openDialog( UserSessionsDialog, {
                 "props": {
                     "userRecord": record,
                 },
@@ -356,7 +356,7 @@ export default {
         },
 
         async _openUserRolesDialog ( record ) {
-            const cmp = await this.$mount( UserRolesDialog, {
+            const cmp = await this.$openDialog( UserRolesDialog, {
                 "props": {
                     "aclId": constants.mainAclId,
                     "userRecord": record,

@@ -121,7 +121,7 @@ export default {
         async showChangePasswordDialog () {
             this.hide();
 
-            const cmp = await this.$mount( ChangePasswordDialog );
+            const cmp = await this.$openDialog( ChangePasswordDialog );
 
             cmp.ext.show();
         },
@@ -131,7 +131,7 @@ export default {
 
             const module = await import( /* webpackChunkName: "administration" */ "#src/components/administration/dialog" );
 
-            const cmp = await this.$mount( module.default );
+            const cmp = await this.$openDialog( module.default );
 
             cmp.ext.show();
         },
@@ -141,7 +141,7 @@ export default {
 
             const module = await import( /* webpackChunkName: "development" */ "#src/components/development/dialog" );
 
-            const cmp = await this.$mount( module.default );
+            const cmp = await this.$openDialog( module.default );
 
             cmp.ext.show();
         },
@@ -155,7 +155,7 @@ export default {
         async showAboutDialog () {
             this.hide();
 
-            const cmp = await this.$mount( AboutDialog );
+            const cmp = await this.$openDialog( AboutDialog );
 
             cmp.ext.show();
         },

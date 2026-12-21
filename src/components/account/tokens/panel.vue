@@ -178,7 +178,7 @@ export default {
         },
 
         async showCreateTokenDialog () {
-            const cmp = await this.$mount( CreateDialog, {
+            const cmp = await this.$openDialog( CreateDialog, {
                 "props": {
                     "onCreated": () => this.refresh(),
                 },
@@ -191,7 +191,7 @@ export default {
         //     const gridrow = button.up( "gridrow" ),
         //         record = gridrow.getRecord();
 
-        //     const cmp = await this.$mount( RolesDialog );
+        //     const cmp = await this.$openDialog( RolesDialog );
 
         //     cmp.setRecord( record );
 

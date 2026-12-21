@@ -232,7 +232,7 @@ export default {
         },
 
         async _showChartsDialog () {
-            const cmp = await this.$mount( ChartsDialog, {
+            const cmp = await this.$openDialog( ChartsDialog, {
                 "props": {
                     "telegramBotRecord": this.telegramBotRecord,
                     "telegramBotLinkRecord": this.telegramBotLinkRecord,

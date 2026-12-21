@@ -98,7 +98,7 @@ export default {
 
             if ( !record ) return;
 
-            const cmp = await this.$mount( ChartsDialog, {
+            const cmp = await this.$openDialog( ChartsDialog, {
                 "props": {
                     record,
                 },
@@ -110,7 +110,7 @@ export default {
         async showExceptions ( button ) {
             const record = button.up( "gridrow" ).getRecord();
 
-            const cmp = await this.$mount( ExceptionsDialog, {
+            const cmp = await this.$openDialog( ExceptionsDialog, {
                 "props": {
                     record,
                 },

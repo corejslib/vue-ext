@@ -124,7 +124,7 @@ export default {
         },
 
         async _showDetailsDialog ( record ) {
-            const cmp = await this.$mount( DetailsDialog, {
+            const cmp = await this.$openDialog( DetailsDialog, {
                 "props": {
                     "telegramBotRecord": this._telegramBotRecord,
                     "telegramBotUserRecord": record,

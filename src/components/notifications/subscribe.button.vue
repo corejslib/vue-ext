@@ -29,7 +29,7 @@ export default {
         },
 
         async showNotificationsSubscribeDialog () {
-            const dialog = await this.$mount( NotificationsSubscribeDialog, {
+            const dialog = await this.$openDialog( NotificationsSubscribeDialog, {
                 "props": {
                     "centered": false,
                     "aclId": this.aclId,

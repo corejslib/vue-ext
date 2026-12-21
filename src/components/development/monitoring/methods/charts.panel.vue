@@ -491,7 +491,7 @@ export default {
         async _showChartsDialog () {
             if ( !this.record ) return;
 
-            const cmp = await this.$mount( import( "./charts.dialog" ), {
+            const cmp = await this.$openDialog( import( "./charts.dialog" ), {
                 "props": {
                     "record": this.record,
                 },

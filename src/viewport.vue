@@ -108,7 +108,7 @@ export default {
         },
 
         async routeResetPasword () {
-            const cmp = await this.$mount( ResetPasswordDialog );
+            const cmp = await this.$openDialog( ResetPasswordDialog );
 
             cmp.ext.show();
         },
@@ -141,7 +141,7 @@ export default {
             var token = this.$router.searchParams.get( "token" );
 
             if ( token ) {
-                const cmp = await this.$mount( AuthorizationDialog, {
+                const cmp = await this.$openDialog( AuthorizationDialog, {
                     "props": {
                         "emailHint": false,
                         "authorize": async options => {
