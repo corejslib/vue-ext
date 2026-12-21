@@ -84,7 +84,7 @@ export default {
         },
 
         async showAccountDialog () {
-            const cmp = await this.$mount( AccountDialog );
+            const cmp = await this.$openDialog( AccountDialog );
 
             cmp.ext.show();
         },
