@@ -18,6 +18,7 @@ export default class VueExtApp extends VueApp {
 
     // public
     async init () {
+        window[ Symbol.for( "app" ) ] = this;
 
         // init router
         this.#router = new Router( this );
