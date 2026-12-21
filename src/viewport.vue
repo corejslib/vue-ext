@@ -54,12 +54,22 @@ export default {
             const router = this.$app.router;
 
             router.beforeEach( async to => {
-
-                // public route, or user is authorized
-                if ( to.meta.public || this.$app.user ) return true;
-
-                // private route without a session: wait for sign in, then continue navigation
-                return "/signin";
+                if ( this.$app.user ) {
+                    if ( to.meta.public ) {
+                        return "/";
+                    }
+                    else {
+                        return true;
+                    }
+                }
+                else {
+                    if ( to.meta.public ) {
+                        return true;
+                    }
+                    else {
+                        return "/signin";
+                    }
+                }
             } );
         },
 
