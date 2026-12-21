@@ -12,12 +12,6 @@ import ResetPasswordDialog from "#src/components/reset-password.dialog";
 export default {
     "extends": Viewport,
 
-    data () {
-        return {
-            "ready": false,
-        };
-    },
-
     "methods": {
         async _ready ( e ) {
             const cmp = e?.detail?.cmp;
@@ -25,20 +19,7 @@ export default {
 
             this.ext = cmp;
 
-            this.$app.mask();
-
-            this._setupRouter();
-
-            await this.$app.initSession();
-
-            // the router starts the initial navigation on install
-            this.$.appContext.app.use( this.$app.router );
-
-            await this.$router.isReady();
-
-            this.ready = true;
-
-            this.$app.unmask();
+            return Viewport.methods._ready.call( this );
         },
 
         mask () {
