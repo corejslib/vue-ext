@@ -1,6 +1,7 @@
 import "#ext";
 import "#ewc";
 import VueViewport from "@corejslib/vue/app/viewport";
+import mount from "#src/app/viewport/mount";
 
 // must be impoerted after ExtJS
 await import( "@fortawesome/fontawesome-free/css/all.min.css" );
@@ -48,6 +49,8 @@ export default class VueExtViewport extends VueViewport {
         vue.config.globalProperties.toString = function toString () {
             return null;
         };
+
+        vue.use( mount );
 
         return vue;
     }
