@@ -1,5 +1,21 @@
 # Changelog
 
+### v8.18.0 (2026-12-21)
+
+**New features**:
+
+- \[MINOR] feat: add Vue component mounting utilities (● [18e8d8c](https://github.com/corejslib/vue-ext/commit/18e8d8c2); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: expose app instance earlier during initialization (● [7c2decf](https://github.com/corejslib/vue-ext/commit/7c2decf9); 👬 zdm)
+
+**Other changes**:
+
+- docs: refresh localization references and revision dates (● [38635a4](https://github.com/corejslib/vue-ext/commit/38635a47); 👬 zdm)
+
+Compare with the previous release: [v8.17.0...v8.18.0](https://github.com/corejslib/vue-ext/compare/v8.17.0...v8.18.0)
+
 ### v8.17.0 (2026-12-20)
 
 **New features**:
