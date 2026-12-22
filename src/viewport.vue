@@ -7,7 +7,6 @@
 <script>
 import Viewport from "@corejslib/vue/viewport";
 import AuthorizationDialog from "#src/components/authorization.dialog";
-import ResetPasswordDialog from "#src/components/reset-password.dialog";
 
 export default {
     "extends": Viewport,
@@ -31,45 +30,6 @@ export default {
         },
 
         // XXX -----------------
-
-        // router
-        async route () {
-            this.$app.mask();
-
-            if ( this.$router.path === "/telegram-webapp" ) {
-                await this.routeTelegramWebApp();
-            }
-            else if ( this.$router.path === "/reset-password" ) {
-                await this.routeResetPasword();
-            }
-            else if ( this.$router.path === "/confirm-email" ) {
-                await this.routeConfirmEmail();
-            }
-            else if ( this.$router.path === "/change-email" ) {
-                await this.routeChangeEmail();
-            }
-            else {
-                await this._route();
-            }
-
-            this.$app.unmask();
-        },
-
-        async _route () {
-            if ( this.$app.user ) {
-                return this.routePrivate();
-            }
-            else {
-                return this.routePublic();
-            }
-        },
-
-        async routeResetPasword () {
-            const cmp = await this.$openDialog( ResetPasswordDialog );
-
-            cmp.ext.show();
-        },
-
         async routeConfirmEmail () {
 
             // parse toke
@@ -121,30 +81,6 @@ export default {
             }
 
             this.$router.reload( "/", { "replace": true } );
-        },
-
-        async routePublic () {
-            if ( !this.publicView ) return;
-
-            if ( this.currentView !== "public" ) {
-                this.currentView = "public";
-
-                if ( this.view ) this.view.$unmount();
-
-                this.view = await this.$mount( this.publicView );
-            }
-        },
-
-        async routePrivate () {
-            if ( !this.privateView ) return;
-
-            if ( this.currentView !== "private" ) {
-                this.currentView = "private";
-
-                if ( this.view ) this.view.$unmount();
-
-                this.view = await this.$mount( this.privateView );
-            }
         },
 
         async routeTelegramWebApp () {

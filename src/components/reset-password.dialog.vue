@@ -24,7 +24,7 @@ import Passwords from "#core/crypto/passwords";
 export default {
     "computed": {
         token () {
-            return this.$app.router.searchParams.get( "token" );
+            return this.$route.query.token;
         },
     },
 
@@ -35,8 +35,10 @@ export default {
             if ( !this.token ) {
                 this.$toast( l10n( "Password recovery token was not found" ), 5000 );
 
-                this.close();
+                this._onDestroy();
             }
+
+            this.ext.show();
 
             this.$refs.form.ext.getFields( "password" ).setValidators( {
                 "type": "password-strength",
@@ -47,7 +49,7 @@ export default {
         },
 
         _onDestroy () {
-            this.$router.reload( "/", { "replace": true } );
+            this.$router.replace( "/" );
         },
 
         close () {
