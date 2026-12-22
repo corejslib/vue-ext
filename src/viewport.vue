@@ -30,28 +30,6 @@ export default {
         },
 
         // XXX -----------------
-        async routeConfirmEmail () {
-
-            // parse toke
-            var token = this.$router.searchParams.get( "token" );
-
-            if ( !token ) {
-                this.$toast( l10n( "Email confirmation token is invalid" ) );
-            }
-            else {
-                const res = await this.$api.call( "session/confirm-email-by-token", token );
-
-                if ( res.ok ) {
-                    this.$toast( l10n( "Email confirmed successfully" ) );
-                }
-                else {
-                    this.$toast( res );
-                }
-            }
-
-            this.$router.reload( "/", { "replace": true } );
-        },
-
         async routeChangeEmail () {
 
             // parse toke

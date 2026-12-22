@@ -12,7 +12,8 @@ export default [
         "path": "/confirm-email",
         "name": "confirm-email",
         "meta": {
-            "public": true,
+
+            // "public": true,
         },
         "component": () => import( "#src/components/confirm-email" ),
     },
