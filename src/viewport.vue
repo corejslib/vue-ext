@@ -30,30 +30,6 @@ export default {
             Ext.Viewport.unmask();
         },
 
-        // router
-        _setupRouter () {
-            const router = this.$app.router;
-
-            router.beforeEach( async to => {
-                if ( this.$app.user ) {
-                    if ( to.meta.public ) {
-                        return "/";
-                    }
-                    else {
-                        return true;
-                    }
-                }
-                else {
-                    if ( to.meta.public ) {
-                        return true;
-                    }
-                    else {
-                        return "/signin";
-                    }
-                }
-            } );
-        },
-
         // XXX -----------------
 
         // router

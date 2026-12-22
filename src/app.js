@@ -1,19 +1,12 @@
 import VueApp from "@corejslib/vue/app";
-import { createRouter, createWebHistory } from "vue-router";
-import routes from "@/routes";
 import Telegram from "#src/app/telegram";
 import AuthorizationDialog from "#src/components/authorization.dialog";
-import defaultRoutes from "#src/routes";
+import routes from "#src/routes";
 
 export default class VueExtApp extends VueApp {
-    #router;
     #telegram;
 
     // properties
-    get router () {
-        return this.#router;
-    }
-
     get telegram () {
         return this.#telegram;
     }
@@ -22,16 +15,10 @@ export default class VueExtApp extends VueApp {
     async init () {
         window[ Symbol.for( "app" ) ] = this;
 
-        // init router
-        this.#router = createRouter( {
-            "history": createWebHistory(),
-            "routes": [ ...defaultRoutes, ...routes ],
-        } );
+        await super.init();
 
         // init telegram
         this.#telegram = await Telegram.new( this );
-
-        return super.init();
     }
 
     async reload () {
@@ -49,6 +36,14 @@ export default class VueExtApp extends VueApp {
     }
 
     // protected
+    _createRouter () {
+        const router = super._createRouter();
+
+        router.addRoute( routes );
+
+        return router;
+    }
+
     async _onConnectionError ( res ) {
         if ( res ) this.utils.toast( res );
 
