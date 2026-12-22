@@ -76,7 +76,7 @@ export default class {
 
     // static
     static async new ( app ) {
-        if ( app.router.path !== "/telegram-webapp" ) return;
+        if ( globalThis.location.pathname !== "/telegram-webapp" ) return;
 
         // await import( /* webpackIgnore: true */ "https://telegram.org/js/telegram-web-app.js" );
 
@@ -94,7 +94,7 @@ export default class {
 
         // decode init data
         try {
-            var data = JSON.parse( app.router.searchParams.get( "data" ) );
+            var data = JSON.parse( globalThis.location.searchParams.get( "data" ) );
         }
         catch {}
 
