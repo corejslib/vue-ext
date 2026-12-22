@@ -1,5 +1,9 @@
 export default [
     {
+        "path": "/:pathMatch(.*)*",
+        "component": () => import( "#src/components/404" ),
+    },
+    {
         "path": "/reset-password",
         "component": () => import( "#src/components/reset-password.dialog" ),
     },
