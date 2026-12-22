@@ -13,8 +13,6 @@ export default class VueExtApp extends VueApp {
 
     // public
     async init () {
-        window[ Symbol.for( "app" ) ] = this;
-
         await super.init();
 
         // init telegram
