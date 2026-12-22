@@ -26,10 +26,10 @@ export default {
                             const res = await this.$api.call( "account/set-email-by-token", token, options );
 
                             if ( res.ok ) {
-                                this.$router.reload( "/", { "replace": true } );
-
                                 this.$toast( l10n( "Email address changed" ) );
                             }
+
+                            cmp.ext.close();
 
                             return res;
                         },
