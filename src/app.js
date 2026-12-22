@@ -39,7 +39,7 @@ export default class VueExtApp extends VueApp {
     _createRouter () {
         const router = super._createRouter();
 
-        router.addRoute( routes );
+        for ( const route of routes ) router.addRoute( route );
 
         return router;
     }
