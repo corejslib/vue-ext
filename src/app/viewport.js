@@ -3,9 +3,9 @@ import "#ewc";
 import VueViewport from "@corejslib/vue/app/viewport";
 import mount from "#src/app/viewport/mount";
 
-// must be impoerted after ExtJS
-await import( "@fortawesome/fontawesome-free/css/all.min.css" );
-await import( "./viewport/ext.override.masks.js" );
+// must be imported after ExtJS
+await import( /* webpackPreload: true */ "@fortawesome/fontawesome-free/css/all.min.css" );
+await import( /* webpackPreload: true */ "./viewport/ext.override.masks.js" );
 
 export default class VueExtViewport extends VueViewport {
 
