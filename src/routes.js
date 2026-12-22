@@ -21,7 +21,8 @@ export default [
         "path": "/change-email",
         "name": "change-email",
         "meta": {
-            "public": true,
+
+            // "public": true,
         },
         "component": () => import( "#src/components/change-email" ),
     },
