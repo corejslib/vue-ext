@@ -32,6 +32,6 @@ export default [
         "meta": {
             "public": true,
         },
-        "component": () => import( "#src/components/empty" ),
+        "component": () => import( "#src/components/telegram-web-app" ),
     },
 ];

@@ -27,26 +27,6 @@ export default {
         unmask () {
             Ext.Viewport.unmask();
         },
-
-        // XXX -----------------
-        async routeTelegramWebApp () {
-            if ( !this.$app.telegram ) {
-                this.$utils.alert( l10n( "Telegram web application initialized incorrectly" ) );
-
-                return;
-            }
-
-            // load telegram components
-            await import( "@/telegram-components" );
-
-            const components = ( await import( "#src/components/telegram/components" ) ).default;
-
-            const botComponent = components.get( this.$app.telegram.bot.type );
-
-            if ( !botComponent ) return this.$app.telegram.close();
-
-            await botComponent.runWebApp( this );
-        },
     },
 };
 </script>
