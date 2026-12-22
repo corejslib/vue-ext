@@ -24,7 +24,7 @@ export default [
 
             // "public": true,
         },
-        "component": () => import( "#src/components/change-email" ),
+        "component": () => import( "#src/components/confirm-change-email" ),
     },
     {
         "path": "/telegram-webapp",

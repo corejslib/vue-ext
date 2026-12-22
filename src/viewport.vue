@@ -6,7 +6,6 @@
 
 <script>
 import Viewport from "@corejslib/vue/viewport";
-import AuthorizationDialog from "#src/components/authorization.dialog";
 
 export default {
     "extends": Viewport,
@@ -30,37 +29,6 @@ export default {
         },
 
         // XXX -----------------
-        async routeChangeEmail () {
-
-            // parse toke
-            var token = this.$router.searchParams.get( "token" );
-
-            if ( token ) {
-                const cmp = await this.$openDialog( AuthorizationDialog, {
-                    "props": {
-                        "emailHint": false,
-                        "authorize": async options => {
-                            const res = await this.$api.call( "account/set-email-by-token", token, options );
-
-                            if ( res.ok ) {
-                                this.$router.reload( "/", { "replace": true } );
-
-                                this.$toast( l10n( "Email address changed" ) );
-                            }
-
-                            return res;
-                        },
-                    },
-                } );
-
-                this.$app.unmask();
-
-                await cmp.show();
-            }
-
-            this.$router.reload( "/", { "replace": true } );
-        },
-
         async routeTelegramWebApp () {
             if ( !this.$app.telegram ) {
                 this.$utils.alert( l10n( "Telegram web application initialized incorrectly" ) );
