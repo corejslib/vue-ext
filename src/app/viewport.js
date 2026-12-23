@@ -4,8 +4,12 @@ import VueViewport from "@corejslib/vue/app/viewport";
 import mount from "#src/app/viewport/mount";
 
 // must be imported after ExtJS
-await import( /* webpackPreload: true */ "@fortawesome/fontawesome-free/css/all.min.css" );
-await import( /* webpackPreload: true */ "./viewport/ext.override.masks.js" );
+await Promise.all( [
+
+    //
+    import( /* webpackPreload: true */ "@fortawesome/fontawesome-free/css/all.min.css" ),
+    import( /* webpackPreload: true */ "./viewport/ext.override.masks.js" ),
+] );
 
 export default class VueExtViewport extends VueViewport {
 
@@ -30,15 +34,15 @@ export default class VueExtViewport extends VueViewport {
         } );
     }
 
-    mount ( selector ) {
+    async mount ( selector ) {
 
         // mount to the Ext.Viewport
-        super.mount( Ext.Viewport.el.dom );
+        return super.mount( Ext.Viewport.el.dom );
     }
 
     // protected
-    _createVauApp () {
-        const vue = super._createVauApp();
+    async _createVauApp () {
+        const vue = await super._createVauApp();
 
         // components requires .toString() method,
         // because ext is trying to convert component to string when component is passed as scope to .on() call
