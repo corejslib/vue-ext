@@ -11,15 +11,8 @@ export default {
     "extends": Viewport,
 
     "methods": {
-        async _ready ( e ) {
-            const cmp = e?.detail?.cmp;
-            if ( !cmp ) return;
 
-            this.ext = cmp;
-
-            return Viewport.methods._ready.call( this );
-        },
-
+        // public
         mask () {
             Ext.Viewport.mask();
         },
