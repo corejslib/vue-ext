@@ -2,6 +2,7 @@ import "#ext";
 import "#ewc";
 import VueViewport from "@corejslib/vue/app/viewport";
 import mount from "#src/app/viewport/mount";
+import openDialog from "#src/app/viewport/open-dialog";
 
 // must be imported after ExtJS
 await Promise.all( [
@@ -50,6 +51,7 @@ export default class VueExtViewport extends VueViewport {
             return null;
         };
 
+        vue.use( openDialog );
         vue.use( mount );
 
         return vue;
