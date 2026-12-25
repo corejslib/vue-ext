@@ -6,7 +6,7 @@ function isEsModule ( obj ) {
     return obj.__esModule || ( hasSymbol && obj[ Symbol.toStringTag ] === "Module" );
 }
 
-// $openDialog for usage outside of components, appendTo is required
+// $openDialog for usage outside of components
 export let mountDialog;
 
 export default {
@@ -15,7 +15,7 @@ export default {
         /*
          * $openDialog(component, { appendTo, props })
          * component: required, the component to be created/mounted
-         * appendTo: if specified, the element or ext component to mount the component into
+         * appendTo: the element or ext component to mount the component into, defaults to Ext.Viewport for floated EXT-DIALOG, otherwise to document.body
          * props: props to be passed onto the component, this can include HTML attributes like id or class, and event listeners, e.g. onSave
          *
          * returns vue component instance
@@ -61,7 +61,7 @@ export default {
                     if ( vnode.el.getAttribute( "floated" ) !== "false" ) appendTo = Ext.Viewport;
                 }
 
-                appendTo ||= this.$.vnode.el;
+                appendTo ||= document.body;
             }
 
             // append to the dom
