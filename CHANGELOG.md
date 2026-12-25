@@ -1,5 +1,55 @@
 # Changelog
 
+### v8.19.0 (2026-12-25)
+
+**New features**:
+
+- \[MINOR] feat: add dialog close lifecycle and append target support (● [0a6be98](https://github.com/corejslib/vue-ext/commit/0a6be98c); 👬 zdm)
+
+- \[MINOR] feat: add dialog component unmount and ext cleanup (● [7d799dd](https://github.com/corejslib/vue-ext/commit/7d799dd7); 👬 zdm)
+
+- \[MINOR] feat: add extjs viewport dialog integration (● [d849499](https://github.com/corejslib/vue-ext/commit/d8494999); 👬 zdm)
+
+- \[MINOR] feat: add not-found route (● [79ed51a](https://github.com/corejslib/vue-ext/commit/79ed51a7); 👬 zdm)
+
+- \[MINOR] feat: enhance 404 page layout and navigation (● [7f65ba3](https://github.com/corejslib/vue-ext/commit/7f65ba30); 👬 zdm)
+
+- \[MINOR] feat: expose mountDialog for dialogs outside components (● [0929cf5](https://github.com/corejslib/vue-ext/commit/0929cf5d); 👬 zdm)
+
+- \[MINOR] feat: migrate to vue router (● [26f23a7](https://github.com/corejslib/vue-ext/commit/26f23a78), [583ed92](https://github.com/corejslib/vue-ext/commit/583ed92a), [db54d77](https://github.com/corejslib/vue-ext/commit/db54d771), [f86ab8b](https://github.com/corejslib/vue-ext/commit/f86ab8bc), [4dc684b](https://github.com/corejslib/vue-ext/commit/4dc684b9), and more...; 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: close confirmation modal after changing email (● [2871e49](https://github.com/corejslib/vue-ext/commit/2871e496); 👬 zdm)
+
+- \[PATCH] fix: default open dialog mounting to document body (● [c50817f](https://github.com/corejslib/vue-ext/commit/c50817fc); 👬 zdm)
+
+- \[PATCH] fix: make viewport mount async (● [60232c3](https://github.com/corejslib/vue-ext/commit/60232c3f); 👬 zdm)
+
+- \[PATCH] fix: move scrollbars style to vue (● [2cb76f1](https://github.com/corejslib/vue-ext/commit/2cb76f11); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: add webpack preload hints to viewport assets (● [3d338a3](https://github.com/corejslib/vue-ext/commit/3d338a3e); 👬 zdm)
+
+- \[PATCH] refactor: adopt import meta dirname for webpack components (● [1e1c291](https://github.com/corejslib/vue-ext/commit/1e1c2912); 👬 zdm)
+
+- \[PATCH] refactor: refactor locale (● [75ed310](https://github.com/corejslib/vue-ext/commit/75ed310b); 👬 zdm)
+
+- \[PATCH] refactor: refactor openDialog (● [2eac6a4](https://github.com/corejslib/vue-ext/commit/2eac6a43), [de9ce79](https://github.com/corejslib/vue-ext/commit/de9ce797); 👬 zdm)
+
+- \[PATCH] refactor: remove global app registration (● [3deb1a6](https://github.com/corejslib/vue-ext/commit/3deb1a67); 👬 zdm)
+
+- \[PATCH] refactor: remove openDialog viewport plugin (● [9e85155](https://github.com/corejslib/vue-ext/commit/9e851557); 👬 zdm)
+
+**Other changes**:
+
+- chore: update code layout (● [b1ca319](https://github.com/corejslib/vue-ext/commit/b1ca319d), [be7eaa2](https://github.com/corejslib/vue-ext/commit/be7eaa27); 👬 zdm)
+
+- chore(metadata): update Russian and Ukrainian localization catalogs (● [49de2cb](https://github.com/corejslib/vue-ext/commit/49de2cb7); 👬 zdm)
+
+Compare with the previous release: [v8.18.0...v8.19.0](https://github.com/corejslib/vue-ext/compare/v8.18.0...v8.19.0)
+
 ### v8.18.0 (2026-12-21)
 
 **New features**:
