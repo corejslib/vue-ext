@@ -18,6 +18,8 @@ export default {
          *
          * returns vue component instance
          * instance: the instance of the component provided
+         * instance.$unmount(): unmounts the component and destroys the related ext component
+         * instance.ext: the related ext component, only for EXT-* root elements
          */
         app.config.globalProperties.$openDialog = async function ( component, { el, props, children } = {} ) {
 
@@ -67,31 +69,41 @@ export default {
                 el.append( vnode.el );
             }
 
+            let ext,
+                unmounted = false;
+
             const instance = vnode.component.proxy;
 
-            if ( vnode.el.tagName.slice( 0, 4 ) === "EXT-" ) {
+            instance.$unmount = () => {
+                if ( unmounted ) return;
+
+                unmounted = true;
+
+                if ( ext && !ext.destroyed && !ext.destroying ) ext.destroy();
+
+                // vue removes the element from its actual parent
+                render( null, container );
+            };
+
+            if ( vnode.el.tagName?.startsWith( "EXT-" ) ) {
                 return new Promise( resolve => {
                     vnode.el.addEventListener(
                         "ready",
                         e => {
-                            const ext = e.detail.cmp;
+                            ext = e.detail.cmp;
 
-                            // ext is destoryed
+                            // ext is destroyed
                             if ( ext.destroyed ) {
-
-                                // XXX now to unmount???
-                                // instance.$unmount();
+                                instance.$unmount();
                             }
                             else {
                                 instance.ext = ext;
 
-                                // destroy instance on ext destroyed
-                                // XXX is it unmounted automatically???
-                                // ext.on( "destroy", () => instance.$unmount(), null, { "single": true } );
+                                // unmount after ext has finished destroying itself
+                                ext.on( "destroy", () => queueMicrotask( instance.$unmount ), null, { "single": true } );
 
                                 // add ext to the current container
-                                // XXX
-                                // if ( el instanceof Ext.Container ) el.add( ext );
+                                if ( el instanceof Ext.Container ) el.add( ext );
                             }
 
                             resolve( instance );
