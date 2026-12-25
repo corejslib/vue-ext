@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Language: uk\n"
-"PO-Revision-Date: 2026-12-21T10:19:15.597145996Z\n"
+"PO-Revision-Date: 2026-12-25T17:25:09.559996094Z\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Search-Path: /src/**\n"
 
@@ -13,6 +13,10 @@ msgstr[0] "${n} день"
 msgstr[1] "${n} дні"
 msgstr[2] "${n} днів"
 
+#: ../../src/components/404.vue:5:38
+msgid "404 Page not found"
+msgstr "Сторінку 404 не знайдено"
+
 #: ../../src/components/about.dialog.vue:2:51
 #: ../../src/components/application/menu.vue:42:31
 msgid "About the project"
@@ -22,7 +26,7 @@ msgstr "Про проєкт"
 msgid "Accent color"
 msgstr "Колір акценту"
 
-#: ../../src/app.js:79:21
+#: ../../src/app.js:77:21
 msgid "Access denied"
 msgstr "Доступ заборонено"
 
@@ -280,7 +284,7 @@ msgstr "Підтвердження"
 msgid "Confirmation email sent"
 msgstr "Лист із підтвердженням надіслано"
 
-#: ../../src/app.js:53:21
+#: ../../src/app.js:51:21
 msgid "Connection error"
 msgstr "Помилка з'єднання"
 
@@ -483,7 +487,7 @@ msgstr "Електронна пошта"
 msgid "Email address"
 msgstr "Адреса email"
 
-#: ../../src/viewport.vue:117:45
+#: ../../src/components/confirm-change-email.vue:29:45
 msgid "Email address changed"
 msgstr "Адреса електронної пошти змінена"
 
@@ -495,11 +499,11 @@ msgstr "Електронну адресу підтверджено"
 msgid "Email change"
 msgstr "Зміна email"
 
-#: ../../src/viewport.vue:86:29
+#: ../../src/components/confirm-email.vue:20:29
 msgid "Email confirmation token is invalid"
 msgstr "Токен підтвердження електронної пошти недійсний"
 
-#: ../../src/viewport.vue:92:33
+#: ../../src/components/confirm-email.vue:26:33
 msgid "Email confirmed successfully"
 msgstr "Електронна пошта успішно підтверджена"
 
@@ -606,6 +610,10 @@ msgstr "Використано HDD (%)"
 #: ../../src/components/development/monitoring/instances/charts.panel.vue:655:28
 msgid "HDD used (MB)"
 msgstr "Використано HDD (МБ)"
+
+#: ../../src/components/404.vue:8:62
+msgid "Homepage"
+msgstr "Головна сторінка"
 
 #: ../../src/components/notifications/panel.vue:4:40
 msgid "Inbox"
@@ -857,13 +865,13 @@ msgid "Password change instructions were sent to the email address, associated w
 msgstr "Інструкції щодо зміни пароля були надіслані на адресу електронної пошти, пов’язану з вашим обліковим записом."
 
 #: ../../src/components/change-password.dialog.vue:74:29
-#: ../../src/components/reset-password.dialog.vue:77:29
+#: ../../src/components/reset-password.dialog.vue:79:29
 msgid "Password changed"
 msgstr "Пароль змінено"
 
 #: ../../src/components/administration/users/create-user.dialog.vue:65:25
 #: ../../src/components/change-password.dialog.vue:92:25
-#: ../../src/components/reset-password.dialog.vue:91:25
+#: ../../src/components/reset-password.dialog.vue:93:25
 msgid "Password copied to the clipboard"
 msgstr "Пароль скопійовано в буфер обміну"
 
@@ -878,7 +886,7 @@ msgstr "Токен відновлення пароля не знайдено"
 #: ../../src/components/administration/users/create-user.dialog.vue:79:64
 #: ../../src/components/authentication/signup.panel.vue:75:64
 #: ../../src/components/change-password.dialog.vue:62:64
-#: ../../src/components/reset-password.dialog.vue:65:64
+#: ../../src/components/reset-password.dialog.vue:67:64
 msgid "Passwords do not match"
 msgstr "Паролі не збігаються"
 
@@ -1007,7 +1015,7 @@ msgstr "Відновити"
 msgid "Refresh"
 msgstr "Оновити"
 
-#: ../../src/app.js:81:22
+#: ../../src/app.js:79:22
 msgid "Reload"
 msgstr "Перезавантажити"
 
@@ -1114,7 +1122,7 @@ msgstr "Виберіть користувача"
 msgid "Send token"
 msgstr "Надіслати токен"
 
-#: ../../src/app.js:65:21
+#: ../../src/app.js:63:21
 msgid "Session closed"
 msgstr "Сесію закрито"
 
@@ -1198,7 +1206,7 @@ msgstr "Підписані користувачі"
 msgid "Subscription status"
 msgstr "Статус підписки"
 
-#: ../../src/viewport.vue:159:35
+#: ../../src/components/telegram-webapp.vue:12:35
 msgid "Telegram web application initialized incorrectly"
 msgstr "Веб-програма Telegram ініціалізована неправильно"
 
@@ -1256,7 +1264,7 @@ msgstr "Режим UI"
 msgid "UI version"
 msgstr "Версія UI"
 
-#: ../../src/app.js:52:32
+#: ../../src/app.js:50:32
 msgid "Unable to connect to the API server. Check that you have an internet connection."
 msgstr "Не вдається підключитися до сервера API. Перевірте, чи є у вас підключення до Інтернету."
 
@@ -1364,7 +1372,7 @@ msgstr "Увага"
 msgid "Watch"
 msgstr "Слідкувати"
 
-#: ../../src/app.js:78:46
+#: ../../src/app.js:76:46
 msgid "Your access permissions were changed on API server. Please, reload application to apply updates."
 msgstr "Ваші права доступу змінено на сервері API. Будь ласка, перезавантажте додаток, щоб застосувати оновлення."
 
@@ -1373,7 +1381,7 @@ msgstr "Ваші права доступу змінено на сервері AP
 msgid "Your account"
 msgstr "Ваш акаунт"
 
-#: ../../src/app.js:64:32
+#: ../../src/app.js:62:32
 msgid "Your session was terminated on the API server."
 msgstr "Вашу сесію було завершено на сервері API."
 

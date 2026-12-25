@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Language: ru\n"
-"PO-Revision-Date: 2026-12-21T10:19:15.5886521Z\n"
+"PO-Revision-Date: 2026-12-25T17:25:09.553990967Z\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Search-Path: /src/**\n"
 
@@ -13,6 +13,10 @@ msgstr[0] "${n} день"
 msgstr[1] "${n} дня"
 msgstr[2] "${n} дней"
 
+#: ../../src/components/404.vue:5:38
+msgid "404 Page not found"
+msgstr "Страница 404 не найдена"
+
 #: ../../src/components/about.dialog.vue:2:51
 #: ../../src/components/application/menu.vue:42:31
 msgid "About the project"
@@ -22,7 +26,7 @@ msgstr "О проекте"
 msgid "Accent color"
 msgstr "Цвет акцента"
 
-#: ../../src/app.js:79:21
+#: ../../src/app.js:77:21
 msgid "Access denied"
 msgstr "Доступ запрещен"
 
@@ -280,7 +284,7 @@ msgstr "Подтверждение"
 msgid "Confirmation email sent"
 msgstr "Письмо с подтверждением отправлено"
 
-#: ../../src/app.js:53:21
+#: ../../src/app.js:51:21
 msgid "Connection error"
 msgstr "Ошибка подключения"
 
@@ -483,7 +487,7 @@ msgstr "Электронная почта"
 msgid "Email address"
 msgstr "Адрес email"
 
-#: ../../src/viewport.vue:117:45
+#: ../../src/components/confirm-change-email.vue:29:45
 msgid "Email address changed"
 msgstr "Адрес email изменен"
 
@@ -495,11 +499,11 @@ msgstr "Адрес электронной почты подтвержден"
 msgid "Email change"
 msgstr "Изменение email"
 
-#: ../../src/viewport.vue:86:29
+#: ../../src/components/confirm-email.vue:20:29
 msgid "Email confirmation token is invalid"
 msgstr "Токен подтверждения email неверен"
 
-#: ../../src/viewport.vue:92:33
+#: ../../src/components/confirm-email.vue:26:33
 msgid "Email confirmed successfully"
 msgstr "Email подтвержден успешно"
 
@@ -606,6 +610,10 @@ msgstr "Использовано HDD (%)"
 #: ../../src/components/development/monitoring/instances/charts.panel.vue:655:28
 msgid "HDD used (MB)"
 msgstr "Использовано HDD (МБ)"
+
+#: ../../src/components/404.vue:8:62
+msgid "Homepage"
+msgstr "Главная страница"
 
 #: ../../src/components/notifications/panel.vue:4:40
 msgid "Inbox"
@@ -857,13 +865,13 @@ msgid "Password change instructions were sent to the email address, associated w
 msgstr "Инструкции по изменению пароля отправлены на адрес электронной почты, связанный с вашей учётной записью."
 
 #: ../../src/components/change-password.dialog.vue:74:29
-#: ../../src/components/reset-password.dialog.vue:77:29
+#: ../../src/components/reset-password.dialog.vue:79:29
 msgid "Password changed"
 msgstr "Пароль изменён"
 
 #: ../../src/components/administration/users/create-user.dialog.vue:65:25
 #: ../../src/components/change-password.dialog.vue:92:25
-#: ../../src/components/reset-password.dialog.vue:91:25
+#: ../../src/components/reset-password.dialog.vue:93:25
 msgid "Password copied to the clipboard"
 msgstr "Пароль скопирован в буфер обмена"
 
@@ -878,7 +886,7 @@ msgstr "Токен восстановления пароля не найден"
 #: ../../src/components/administration/users/create-user.dialog.vue:79:64
 #: ../../src/components/authentication/signup.panel.vue:75:64
 #: ../../src/components/change-password.dialog.vue:62:64
-#: ../../src/components/reset-password.dialog.vue:65:64
+#: ../../src/components/reset-password.dialog.vue:67:64
 msgid "Passwords do not match"
 msgstr "Пароли не совпадают"
 
@@ -1007,7 +1015,7 @@ msgstr "Восстановить"
 msgid "Refresh"
 msgstr "Обновить"
 
-#: ../../src/app.js:81:22
+#: ../../src/app.js:79:22
 msgid "Reload"
 msgstr "Перезагрузить"
 
@@ -1114,7 +1122,7 @@ msgstr "Выбрать пользователя"
 msgid "Send token"
 msgstr "Отправить токен"
 
-#: ../../src/app.js:65:21
+#: ../../src/app.js:63:21
 msgid "Session closed"
 msgstr "Сессия закрыта"
 
@@ -1198,7 +1206,7 @@ msgstr "Подписавшиеся пользователи"
 msgid "Subscription status"
 msgstr "Статус подписки"
 
-#: ../../src/viewport.vue:159:35
+#: ../../src/components/telegram-webapp.vue:12:35
 msgid "Telegram web application initialized incorrectly"
 msgstr "Веб-приложение Telegram инициализировано неправильно"
 
@@ -1256,7 +1264,7 @@ msgstr "Режим UI"
 msgid "UI version"
 msgstr "Версия UI"
 
-#: ../../src/app.js:52:32
+#: ../../src/app.js:50:32
 msgid "Unable to connect to the API server. Check that you have an internet connection."
 msgstr "Не удалось подключиться к серверу API. Проверьте, что у вас есть подключение к интернету."
 
@@ -1364,7 +1372,7 @@ msgstr "Внимание"
 msgid "Watch"
 msgstr "Следить"
 
-#: ../../src/app.js:78:46
+#: ../../src/app.js:76:46
 msgid "Your access permissions were changed on API server. Please, reload application to apply updates."
 msgstr "Ваши права доступа были изменены на сервере API. Пожалуйста, перезагрузите приложение, чтобы применить обновления."
 
@@ -1373,7 +1381,7 @@ msgstr "Ваши права доступа были изменены на сер
 msgid "Your account"
 msgstr "Ваш аккаунт"
 
-#: ../../src/app.js:64:32
+#: ../../src/app.js:62:32
 msgid "Your session was terminated on the API server."
 msgstr "Ваша сессия была завершена на сервере API."
 
