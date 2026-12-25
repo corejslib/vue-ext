@@ -6,6 +6,9 @@ function isEsModule ( obj ) {
     return obj.__esModule || ( hasSymbol && obj[ Symbol.toStringTag ] === "Module" );
 }
 
+// $openDialog for usage outside of components, appendTo is required
+export let mountDialog;
+
 export default {
     install ( app, options ) {
 
@@ -131,5 +134,7 @@ export default {
                 return instance;
             }
         };
+
+        mountDialog = app.config.globalProperties.$openDialog;
     },
 };
