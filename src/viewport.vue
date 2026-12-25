@@ -20,6 +20,16 @@ export default {
         unmask () {
             Ext.Viewport.unmask();
         },
+
+        // protected
+        async _ready ( e ) {
+            const cmp = e?.detail.cmp;
+            if ( !cmp ) return;
+
+            this.ext = cmp;
+
+            return Viewport.methods._ready.call( this );
+        },
     },
 };
 </script>
