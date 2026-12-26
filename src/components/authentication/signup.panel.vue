@@ -8,7 +8,7 @@
 
         <!-- oauth -->
         <ext-container layout="center">
-            <OauthContainer margin="0 0 10 0" width="95%" @tap="_oauthTap"/>
+            <OauthContainer margin="0 0 10 0" width="100%" @tap="_oauthTap"/>
         </ext-container>
 
         <ext-fieldpanel ref="form" defaults='{"margin":"0 0 0 0"}'>
