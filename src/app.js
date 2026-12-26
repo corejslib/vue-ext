@@ -15,6 +15,8 @@ export default class VueExtApp extends VueApp {
     async init () {
         await super.init();
 
+        this._addRoutes( routes );
+
         // init telegram
         this.#telegram = await Telegram.new( this );
     }
@@ -34,14 +36,6 @@ export default class VueExtApp extends VueApp {
     }
 
     // protected
-    _createRouter () {
-        const router = super._createRouter();
-
-        for ( const route of routes ) router.addRoute( route );
-
-        return router;
-    }
-
     async _onConnectionError ( res ) {
         if ( res ) this.utils.toast( res );
 
