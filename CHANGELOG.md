@@ -1,5 +1,23 @@
 # Changelog
 
+### v8.19.1 (2026-12-26)
+
+**Bug fixes**:
+
+- \[PATCH] fix: adjust oauth container width to 100% (● [ff14707](https://github.com/corejslib/vue-ext/commit/ff14707a); 👬 zdm)
+
+- \[PATCH] fix: fix routes (● [d874d99](https://github.com/corejslib/vue-ext/commit/d874d997), [41abc04](https://github.com/corejslib/vue-ext/commit/41abc042), [38d99ab](https://github.com/corejslib/vue-ext/commit/38d99abd); 👬 zdm)
+
+- \[PATCH] fix: keep authentication dialog open and unmask the viewport (● [267d168](https://github.com/corejslib/vue-ext/commit/267d1687); 👬 zdm)
+
+- \[PATCH] fix: use the authentication dialog extension to display (● [737e4cb](https://github.com/corejslib/vue-ext/commit/737e4cbf); 👬 zdm)
+
+**Other changes**:
+
+- docs: refresh locale metadata and source references (● [211f66b](https://github.com/corejslib/vue-ext/commit/211f66bb); 👬 zdm)
+
+Compare with the previous release: [v8.19.0...v8.19.1](https://github.com/corejslib/vue-ext/compare/v8.19.0...v8.19.1)
+
 ### v8.19.0 (2026-12-25)
 
 **New features**:
