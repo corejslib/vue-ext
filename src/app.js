@@ -1,5 +1,6 @@
 import VueApp from "@corejslib/vue/app";
 import Telegram from "#src/app/telegram";
+import AuthenticationDialog from "#src/components/authentication/dialog";
 import AuthorizationDialog from "#src/components/authorization.dialog";
 import routes from "#src/routes";
 
@@ -61,7 +62,11 @@ export default class VueExtApp extends VueApp {
     }
 
     // XXX
-    async _onAuthentication () {}
+    async _onAuthentication () {
+        const cmp = await this.viewport.vue.$openDialog( AuthenticationDialog );
+
+        return cmp.show();
+    }
 
     async _onAuthorization () {
         const cmp = await this.viewport.vue.$openDialog( AuthorizationDialog );
