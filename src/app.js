@@ -65,7 +65,11 @@ export default class VueExtApp extends VueApp {
     async _onAuthentication () {
         const cmp = await this.viewport.vue.$openDialog( AuthenticationDialog );
 
-        return cmp.ext.show();
+        cmp.ext.show();
+
+        this.unmask();
+
+        return new Promise( resolve => {} );
     }
 
     async _onAuthorization () {

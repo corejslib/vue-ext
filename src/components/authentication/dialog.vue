@@ -1,5 +1,5 @@
 <template>
-    <ext-dialog bodyPadding="0" :closable="closable">
+    <ext-dialog bodyPadding="0 5 0 5" :closable="closable">
         <AuthPanel :closable="closable" :resetPasswordEnabled="resetPasswordEnabled" :shadow="shadow" @close="onClose"/>
     </ext-dialog>
 </template>
