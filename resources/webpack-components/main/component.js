@@ -51,4 +51,15 @@ export default class extends WebpackComponent {
 
         return config;
     }
+
+    _getVueLoaderOptions () {
+        const options = {
+            ...super._getVueLoaderOptions(),
+        };
+
+        options.compilerOptions ||= {};
+        options.compilerOptions.isCustomElement = tag => tag.startsWith( "ext-" );
+
+        return options;
+    }
 }
