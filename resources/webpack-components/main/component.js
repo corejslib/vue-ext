@@ -13,11 +13,11 @@ export default class extends WebpackComponent {
             ...super.webpackResolveAlias,
             "#vue": "@corejslib/vue-ext",
 
-            "#ext$": "@corejslib/ext/ext-" + this.buildOptions.extVersion,
-            "#ext": "@corejslib/ext/resources/ext-" + this.buildOptions.extVersion,
-            "#ewc$": "@corejslib/ext/ewc-" + this.buildOptions.ewcVersion,
-            "#ewc": "@corejslib/ext/resources/ewc-" + this.buildOptions.ewcVersion,
-            "#ext-charts$": "@corejslib/ext/ext-charts-" + this.buildOptions.extVersion,
+            "#ext$": "@corejslib/ext/ext-" + this.env.build.extVersion,
+            "#ext": "@corejslib/ext/resources/ext-" + this.env.build.extVersion,
+            "#ewc$": "@corejslib/ext/ewc-" + this.env.build.ewcVersion,
+            "#ewc": "@corejslib/ext/resources/ewc-" + this.env.build.ewcVersion,
+            "#ext-charts$": "@corejslib/ext/ext-charts-" + this.env.build.extVersion,
         };
     }
 
@@ -36,7 +36,7 @@ export default class extends WebpackComponent {
 
         //         if ( resource.includes( "@corejslib/ext/src/ext-charts-" ) ) return true;
 
-        //         if ( resource.includes( "@corejslib/ext/resources/ext-" + this.buildOptions.extVersion + "/charts.js" ) ) return true;
+        //         if ( resource.includes( "@corejslib/ext/resources/ext-" + this.env.build.extVersion + "/charts.js" ) ) return true;
         //     },
         //     "priority": -9,
         //     "chunks": "all",
