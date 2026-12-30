@@ -22,8 +22,8 @@ export default class extends WebpackComponent {
     }
 
     // protected
-    _buildWebpackConfig () {
-        const config = super._buildWebpackConfig();
+    async _buildWebpackConfig () {
+        const config = await super._buildWebpackConfig();
 
         // config.module.rules[1].exclude.push( /[\\/]resources[\\/]ext-[\d.]+[\\/]/, /[\\/]resources[\\/]ewc-[\d.]+[\\/]/ );
 
