@@ -1,5 +1,17 @@
 # Changelog
 
+### v8.19.2 (2026-12-31)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix webpack config (● [76af146](https://github.com/corejslib/vue-ext/commit/76af1464), [b7dd941](https://github.com/corejslib/vue-ext/commit/b7dd9410), [5549a43](https://github.com/corejslib/vue-ext/commit/5549a43c), [2976e52](https://github.com/corejslib/vue-ext/commit/2976e528), [1b7d860](https://github.com/corejslib/vue-ext/commit/1b7d860e); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: replace build options with environment build aliases (● [bef1be8](https://github.com/corejslib/vue-ext/commit/bef1be86); 👬 zdm)
+
+Compare with the previous release: [v8.19.1...v8.19.2](https://github.com/corejslib/vue-ext/compare/v8.19.1...v8.19.2)
+
 ### v8.19.1 (2026-12-26)
 
 **Bug fixes**:
